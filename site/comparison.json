@@ -2,11 +2,11 @@
   "schemaVersion": 4,
   "name": "rehype-katexlil",
   "package": "@itslil/rehype-katex",
-  "measuredAt": "2026-10-03T02:05:48.705889+03:00",
+  "measuredAt": "2026-11-28T11:33:09.036Z",
   "compiler": {
-    "baseRevision": "f7d29bd9",
-    "binarySha256": "8ff44fabb92c949e68240ce6541038fd52e2f3c04d1a9ac470031e4238541c3a",
-    "hasLocalSourceChanges": true
+    "baseRevision": "3cbdfd53",
+    "binarySha256": "53867299fb54d3d46cfeea0889b202050dac90f85224ed821031d048285465a1",
+    "hasLocalSourceChanges": false
   },
   "upstream": {
     "package": "rehype-katex",
@@ -39,11 +39,11 @@
   },
   "scope": "Portable main-entry ESM with matching shared named exports and external imports. The original uses production/default package conditions, keeping data-based entity decoding rather than relying on the DOM.",
   "machine": {
-    "cpu": "AMD EPYC 7763 64-Core Processor",
-    "logicalCpus": 8,
-    "memoryGiB": 15.6,
-    "os": "Linux-7.0.0-1014-azure-x86_64-with-glibc2.39",
-    "node": "v20.19.0"
+    "cpu": "Apple M3 Pro",
+    "logicalCpus": 12,
+    "memoryGiB": 18,
+    "os": "darwin-27.2.0-arm64",
+    "node": "v26.13.0"
   },
   "objectives": [
     {
@@ -52,14 +52,14 @@
       "lilscript": {
         "artifact": "./comparison-artifacts/lilscript-raw.mjs",
         "sizes": {
-          "raw": 1503,
-          "gzip9": 895,
-          "brotli11": 761
+          "raw": 1218,
+          "gzip9": 705,
+          "brotli11": 617
         },
-        "sha256": "d4970cc85b87d36f9c67504bd1823dc539d9f3227a666078da437e525013ddd3",
-        "buildSeconds": 0.4647026340026059,
+        "sha256": "8d3bb38bc3678ce544c8cc7fec435a8f2667f95bae57827c2015fb6402ecaa35",
+        "buildSeconds": 0.17803000000002794,
         "config": "./comparison-artifacts/lilscript-raw.toml",
-        "configSha256": "e5d5ae643657bef3624a124f55c96cf9cc507ebe72fbf57fbc246228ee940ee6"
+        "configSha256": "20df8021d4fdf408ff4a30a80b8547d1da10e8b2fd70ff508752646fbdad597d"
       },
       "original": {
         "tool": "Oxc",
@@ -73,7 +73,7 @@
         "sha256": "956a5c60208c5007f948e45f0b08ea1d21a2f61d8fc5807804c3a51be6461765",
         "buildSeconds": 0.17197762799999874
       },
-      "ratio": 1.2062600321027288
+      "ratio": 0.9775280898876404
     },
     {
       "objective": "gzip",
@@ -81,14 +81,14 @@
       "lilscript": {
         "artifact": "./comparison-artifacts/lilscript-gzip.mjs",
         "sizes": {
-          "raw": 1515,
-          "gzip9": 847,
-          "brotli11": 734
+          "raw": 1224,
+          "gzip9": 689,
+          "brotli11": 600
         },
-        "sha256": "4ee5be7e65cfaaeae928af42a1985ec801a9dd638d3c3ef483e472d7d01f3aaf",
-        "buildSeconds": 0.6149077139998553,
+        "sha256": "17f3c992dec84bc24c8972ebda444575382e02e95c33b95a966d85fb7aa32f21",
+        "buildSeconds": 0.19877908299997216,
         "config": "./comparison-artifacts/lilscript-gzip.toml",
-        "configSha256": "477829228a8c673a76dc10d1f67853fe8d84cebfe7285fa097d071901163f4c1"
+        "configSha256": "dc507d5dfb3cc5ed69db177101b0c3de98ecdf828228d1fc3004393e056e0299"
       },
       "original": {
         "tool": "Oxc",
@@ -102,7 +102,7 @@
         "sha256": "956a5c60208c5007f948e45f0b08ea1d21a2f61d8fc5807804c3a51be6461765",
         "buildSeconds": 0.17197762799999874
       },
-      "ratio": 1.21
+      "ratio": 0.9842857142857143
     },
     {
       "objective": "brotli",
@@ -110,14 +110,14 @@
       "lilscript": {
         "artifact": "./comparison-artifacts/lilscript-brotli.mjs",
         "sizes": {
-          "raw": 1517,
-          "gzip9": 850,
-          "brotli11": 729
+          "raw": 1236,
+          "gzip9": 696,
+          "brotli11": 590
         },
-        "sha256": "1c4573d24c3a4b89e5247ab98b2a9e8e362b6215288c4d486450b3db17d03a8e",
-        "buildSeconds": 1.867154522002238,
+        "sha256": "50f6334ed4746eebcbf5ac9a394a118c68b1e789edab74cf98f20cc92d5401b9",
+        "buildSeconds": 0.7324389160000137,
         "config": "./comparison-artifacts/lilscript-brotli.toml",
-        "configSha256": "e95707e207d00ac39dfc7573cf3f4f8c37aa400bcd20044829de81f4fc136221"
+        "configSha256": "ef5db7543c4d58a7954e40b12d87acf9274763814d02519d5a1f0f429a56cd64"
       },
       "original": {
         "tool": "Oxc",
@@ -131,7 +131,7 @@
         "sha256": "956a5c60208c5007f948e45f0b08ea1d21a2f61d8fc5807804c3a51be6461765",
         "buildSeconds": 0.17197762799999874
       },
-      "ratio": 1.1892332789559543
+      "ratio": 0.9624796084828712
     }
   ],
   "minifiers": [
@@ -192,5 +192,104 @@
       }
     ],
     "scope": "Main ESM entry; selected corpora and API checks, not all package formats or complete upstream equivalence."
+  },
+  "variations": {
+    "compat": {
+      "label": "Original JS API (drop-in)",
+      "description": "Preserves exact upstream npm exports, public JS property names, and compatibility DX."
+    },
+    "native": {
+      "label": "LilScript-native (closed-world)",
+      "description": "LilScript-native closed-world surface: all library exports kept live, JS named-export & DX contract ceremony removed with full internal property mangling.",
+      "objectives": [
+        {
+          "objective": "raw",
+          "metric": "raw",
+          "lilscript": {
+            "artifact": "./comparison-artifacts/lilscript-native-raw.mjs",
+            "sizes": {
+              "raw": 1219,
+              "gzip9": 702,
+              "brotli11": 632
+            },
+            "sha256": "01dd78993526c75a2624372785867a1f9d4ab64bac8edd2a71aa8cec5448477a",
+            "buildSeconds": 0.17739487499999815,
+            "config": "./comparison-artifacts/lilscript-native-raw.toml",
+            "configSha256": "4ce3cb649149e0a7bc21bfedf2880f8c19e86e95ce46b7d22f8722898d8cd28e"
+          },
+          "original": {
+            "tool": "Oxc",
+            "version": "via Vite 8.2.1",
+            "artifact": "./comparison-artifacts/original-oxc.mjs",
+            "sizes": {
+              "raw": 1246,
+              "gzip9": 700,
+              "brotli11": 613
+            },
+            "sha256": "956a5c60208c5007f948e45f0b08ea1d21a2f61d8fc5807804c3a51be6461765",
+            "buildSeconds": 0.17197762799999874
+          },
+          "ratio": 0.978330658105939
+        },
+        {
+          "objective": "gzip",
+          "metric": "gzip9",
+          "lilscript": {
+            "artifact": "./comparison-artifacts/lilscript-native-gzip.mjs",
+            "sizes": {
+              "raw": 1231,
+              "gzip9": 687,
+              "brotli11": 593
+            },
+            "sha256": "2e2bcfdbddfc2685d300af58b0b119aedd2bbcb344707d76ef0bde356e7e59f2",
+            "buildSeconds": 0.2695991249999497,
+            "config": "./comparison-artifacts/lilscript-native-gzip.toml",
+            "configSha256": "d26c1c488b4398b8380465ddea519a41d7643888a6ecd0af1abe0d43128660b1"
+          },
+          "original": {
+            "tool": "Oxc",
+            "version": "via Vite 8.2.1",
+            "artifact": "./comparison-artifacts/original-oxc.mjs",
+            "sizes": {
+              "raw": 1246,
+              "gzip9": 700,
+              "brotli11": 613
+            },
+            "sha256": "956a5c60208c5007f948e45f0b08ea1d21a2f61d8fc5807804c3a51be6461765",
+            "buildSeconds": 0.17197762799999874
+          },
+          "ratio": 0.9814285714285714
+        },
+        {
+          "objective": "brotli",
+          "metric": "brotli11",
+          "lilscript": {
+            "artifact": "./comparison-artifacts/lilscript-native-brotli.mjs",
+            "sizes": {
+              "raw": 1237,
+              "gzip9": 695,
+              "brotli11": 595
+            },
+            "sha256": "c1fb0db92b1bc4699061bfa401fcc684d4a1c3baa8a94c3dff46cee8750deb60",
+            "buildSeconds": 1.0884749580000062,
+            "config": "./comparison-artifacts/lilscript-native-brotli.toml",
+            "configSha256": "0f9539ed61143d24e56085cad6014ffa01474b1b149659da0501943216601f3d"
+          },
+          "original": {
+            "tool": "Oxc",
+            "version": "via Vite 8.2.1",
+            "artifact": "./comparison-artifacts/original-oxc.mjs",
+            "sizes": {
+              "raw": 1246,
+              "gzip9": 700,
+              "brotli11": 613
+            },
+            "sha256": "956a5c60208c5007f948e45f0b08ea1d21a2f61d8fc5807804c3a51be6461765",
+            "buildSeconds": 0.17197762799999874
+          },
+          "ratio": 0.9706362153344209
+        }
+      ]
+    }
   }
 }
